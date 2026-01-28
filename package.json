@@ -1,0 +1,11 @@
+{
+  "name": "ritu-playwright",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node tests/test.spec.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.42.0"
+  }
+}
